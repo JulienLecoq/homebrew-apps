@@ -6,31 +6,25 @@ Elle est signée avec Developer ID et notariée par Apple.
 
 ## Installation
 
-Après avoir installé [Homebrew](https://brew.sh), ajoutez le catalogue de Julien Lecoq.
+Avec [Homebrew](https://brew.sh), installez Markdownilo en une seule commande.
 
 ```sh
-brew tap jlecoq/apps https://gitlab.com/jlecoq/homebrew-apps.git
+brew install --cask julienlecoq/apps/markdownilo
 ```
 
-Installez Markdownilo depuis ce catalogue.
-
-```sh
-brew install --cask jlecoq/apps/markdownilo
-```
-
-Si Homebrew demande une confirmation, vérifiez le nom du paquet et l’adresse du catalogue.
+Homebrew récupère le catalogue sur GitHub et télécharge l’application depuis GitLab.
 
 ## Mise à jour
 
 ```sh
 brew update
-brew upgrade --cask jlecoq/apps/markdownilo
+brew upgrade --cask julienlecoq/apps/markdownilo
 ```
 
 ## Désinstallation
 
 ```sh
-brew uninstall --cask jlecoq/apps/markdownilo
+brew uninstall --cask julienlecoq/apps/markdownilo
 ```
 
 La désinstallation conserve vos documents et vos préférences.

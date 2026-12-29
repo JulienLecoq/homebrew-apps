@@ -6,7 +6,7 @@ cask "markdownilo" do
       "markdownilo-#{version}-macos-arm64.zip"
   name "Markdownilo"
   desc "Read Markdown documents with Finder previews"
-  homepage "https://gitlab.com/jlecoq/homebrew-apps"
+  homepage "https://github.com/JulienLecoq/homebrew-apps"
 
   depends_on arch: :arm64
   depends_on macos: :sequoia
