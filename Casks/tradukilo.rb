@@ -1,6 +1,6 @@
 cask "tradukilo" do
-  version "0.3.0"
-  sha256 "439d3e980b99c8fb5d74d3a76b7669d33acc60f8f807216c7a52c1b83c101437"
+  version "0.3.1"
+  sha256 "1d16b17e7d0320423f28c2716e1141754d821ed5fb5119ba4fc40ee1d081b147"
 
   url "https://gitlab.com/api/v4/projects/90868895/packages/generic/tradukilo/#{version}/" \
       "Tradukilo-#{version}-macOS-AppleSilicon.zip"
