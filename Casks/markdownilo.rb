@@ -1,6 +1,6 @@
 cask "markdownilo" do
-  version "0.3.1"
-  sha256 "6a901f2b1e72dd723b8ae9970b92ea47941c9518d05678e53b48fd62f16cd977"
+  version "0.3.2"
+  sha256 "6098fdbc1c565ac91ba6ff4733f475cd0a419a5c613c243c9f555e7b03afcae2"
 
   url "https://gitlab.com/api/v4/projects/90868895/packages/generic/markdownilo/#{version}/" \
       "markdownilo-#{version}-macos-arm64.zip"
